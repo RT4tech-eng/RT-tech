@@ -1,0 +1,7 @@
+IMPORTANT: Package Lock File
+
+After running 'npm install', a package-lock.json file will be generated automatically.
+This file ensures consistent dependency versions across different installations.
+
+DO NOT manually create or edit this file.
+It will be created automatically when you run: npm install
